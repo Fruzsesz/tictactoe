@@ -59,10 +59,10 @@ void checkBoard() {
 int main(){
     clearBoard();
     for (int i = 0; i < 5; i++) {
-        cout <<  "egyes jatekos: ";
+        cout <<  "Egyes jatekos: ";
         ValaszTurn(1);
         checkBoard();
-        cout << endl<<"kettes jatekos: ";
+        cout << endl<<"Kettes jatekos: ";
         ValaszTurn(2);
         checkBoard();
         cout<<endl;
