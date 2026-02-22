@@ -31,6 +31,7 @@ void ValaszTurn(const int val) {
         board[x-1][y-1]=val;
         getBoard();
     }
+
 }
 void checkBoard() {
     for (int i = 0; i < 3; i++) {
@@ -60,11 +61,12 @@ int main(){
     for (int i = 0; i < 5; i++) {
         cout <<  "egyes jatekos: ";
         ValaszTurn(1);
+        checkBoard();
         cout << endl<<"kettes jatekos: ";
         ValaszTurn(2);
-        cout<<endl;
         checkBoard();
-        int kor =i++;
+        cout<<endl;
+        const int kor =i+1;
         cout << endl<<"kor: "<<kor<<endl;
     }
 
